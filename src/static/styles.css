@@ -129,6 +129,11 @@ section h3 {
   font-size: 0.9rem;
 }
 
+.availability.full {
+  color: #c62828;
+  font-weight: 700;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
